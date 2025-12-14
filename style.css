@@ -1,0 +1,17 @@
+header{
+    color: seagreen;
+    background-color: maroon;
+}
+#nav{
+    background-color:black;
+    color: rgb(239, 234, 228);
+
+}
+#main-content{
+    color: thistle;
+    background-color: darkslategray;
+}
+form{
+    background-color: darkolivegreen;
+    color:aqua;
+}
